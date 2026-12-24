@@ -1,5 +1,7 @@
 # Headroom
 
+**Status: closed (December 2026).** The hypothesis was tested and did not hold; this repository is the record of that negative result.
+
 Headroom asks whether a local LLM agent on a laptop should change its configuration when the laptop gets busy. It compares the best fixed configuration with the best configuration chosen separately for each condition (the "oracle"). If the oracle is not clearly faster, adapting has nothing to win.
 
 **Answer, for this laptop and config space: no.** Memory pressure, CPU contention, fewer threads, a video export and a screen recording each slow every configuration by about the same fraction. So the configuration that is best at baseline stays best, within a few percent, under every condition. The one exception is near-total VRAM exhaustion, where a smaller context is 11.5% faster. This held on 26 held-out task templates that no model saw until the final run.
